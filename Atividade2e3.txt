@@ -1,0 +1,7 @@
+Ao rodar o server.py o servidor é executado normalmente ao apresentar a mensagem "Servidor RPC em execução...", porém, ao rodar o client.py o arquivo não roda pois no exemplo fornecido o server.py registra "subtração" e não uma soma e isso gera um erro.
+
+A diferença entre RPC e API REST é no modo em que elas estruturam a comunicação entre cliente e servidor, no caso, o RPC executa as chamadas como se fossem locais, ou seja, o cliente faz uma chamada remotamente e o servidor retorna. Já a API REST não executa nada diretamente e sim da acesso a recursos do servidor através de requisições.
+
+
+
+
